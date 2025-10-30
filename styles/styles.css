@@ -1,0 +1,40 @@
+/* Features-section styles */
+.features-section {
+    /* Affects only .left-column and .right-column */
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    font-size: 2.5em;
+    color: rgb(255, 255, 255);
+}    
+
+.features-section > .left-column {
+    padding-left: 50px;
+}
+
+.features-section > .left-column > .first-row {
+    font-weight: 300;
+}
+
+.features-section > .left-column > .first-row i {
+    color: blanchedalmond;
+}
+
+.features-section > .left-column > .second-row {
+    font-size: 0.8em;
+    font-weight: 300;
+    color: rgb(209, 211, 222);
+}
+
+.features-section > .right-column > .text {
+    font-size: 0.7em;
+}
+
+.features-section > .right-column > .text h7 {
+    color: rgb(118, 218, 255);
+}
+
+.features-section > .right-column img {
+    width: 600px;
+    height: 100%;
+}

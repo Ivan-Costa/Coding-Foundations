@@ -1,0 +1,71 @@
+.navigation-wrapper {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 15px;
+}
+
+/* Left column styles */
+.navigation-wrapper > .left-column > .logo img {
+    width: 180px;
+    height: 30px;
+}
+
+/* Center column styles */
+.navigation-wrapper > .center-column {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-gap: 42px;
+    width: 700px;
+}
+
+.navigation-wrapper > .center-column > .links-wrapper > .explore {
+    color: rgb(196, 183, 4);
+    padding-left: 20px;
+}
+
+.navigation-wrapper > .center-column > .links-wrapper > .menu {
+    display: flex;
+    justify-content: space-between;
+    width: 400px;
+    padding-left: 20px;
+    padding-top: 10px;
+}
+
+.navigation-wrapper > .center-column > .links-wrapper > .menu > .nav-link {
+    font-weight: 900;
+}
+
+.navigation-wrapper > .center-column > .links-wrapper > .menu > .nav-link a {
+    color: white;    
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.navigation-wrapper > .center-column > .links-wrapper > .menu > .nav-link a:hover {
+    text-decoration: none;
+    color:#e0d4a1;
+}
+
+.navigation-wrapper > .center-column > .links-wrapper > .menu > .spark a {
+    color: grey;
+    text-decoration: none;
+}
+
+.navigation-wrapper > .center-column > .links-wrapper > .menu > .spark a:hover {
+    color: #e0d4a1;
+    text-decoration: none;
+}
+
+.navigation-wrapper > .center-column > .links-wrapper > .menu > .spark a > i {
+    padding-left: 15px;
+}
+
+/* Right column styles */
+.navigation-wrapper > .right-column {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;    
+    width: 500px;
+}

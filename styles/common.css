@@ -1,0 +1,8 @@
+body {
+    margin: 0px;
+    font-family: "Lato", Tahoma, Sans-Serif;
+    font-style: normal;
+    background-color: rgb(52, 59, 66);
+    box-shadow: -164px -113px 225px 33px rgba(0,0,0,0.93) inset;
+    position: relative;
+}
